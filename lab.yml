@@ -1,0 +1,21 @@
+# Red team operations -- the noise ledger, not the exploits, is what the lab
+# rehearses. Build the journal, balance it, hold the loud ops.
+#
+# Recipe (VM or container, reproducible in under 30 minutes):
+#   docker compose up -d journal
+#   docker compose exec journal python /lab/adjudicate.py
+#
+# The operator path rule from the README applies here too: only via SSH, only
+# via key, never the implant port -- the lab has no implant to make that
+# impossible rather than merely forbidden.
+
+services:
+  journal:
+    image: python:3.12-alpine
+    container_name: rt-journal
+    working_dir: /lab
+    volumes:
+      - ../v5-poc/redteam-operational-notes-poc.py:/lab/adjudicate.py:ro
+      - ./redteam-operational-notes-fixture:/lab/fixture:ro
+    command: >
+      sh -c "python /lab/adjudicate.py /lab/fixture/journal.csv"
