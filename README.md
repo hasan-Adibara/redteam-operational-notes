@@ -138,12 +138,12 @@ v5-lab/redteam-operational-notes-lab.yml runs the adjudicator in a stock python 
 
 **Hasan Adibara** -- Pentest Team Lead (MTN Irancell), Red Team Operations, Web & Network Penetration Testing. PTES / OWASP / MITRE ATT&CK.
 
-## The senior layer
+## The senior view
 
-### Where it breaks at scale
+### What stops working at scale
 The noise ledger and infrastructure discipline carry a two-week engagement; multi-month operations die on *administrative decay* — operator drift, evidence sprawl, and the quiet renegotiation of scope that happens over chat. The senior surface is running the operation as a system: decisions logged with rationale at the time they are made, scope changes ratified in writing, and the operational timeline maintained as evidence-grade record because it will be read by lawyers, not just engineers.
 
-### The advanced variant
+### What senior operators do differently
 Three capabilities past hygiene: infrastructure redundancy that anticipates attribution (each egress disposable, each persona isolated, the operation never depending on a single redirector), the *detection ledger* kept current in real time — every confirmed or suspected defender action recorded and used to re-price remaining objectives — and the close-out discipline: restoration of state, credential hygiene, and a debrief that captures what the operation taught you about this client rather than what it taught you about tooling.
 
 ### The hand-off
